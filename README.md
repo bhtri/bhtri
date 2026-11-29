@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年11月28日**
+### **2026年11月29日**
 
 <div align="center">
 <table>
@@ -37,23 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 恋する人のために食事の支度をしている女の姿ほど、胸打つものはない。
+> 頑張ったものは、みな戦士だ
 
-<p align="right"><b>— T・ウルフ（米・作家）</b></p>
+<p align="right"><b>— アイゼン(葬送のフリーレン)</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Biết rõ ý nghĩa này,
-Bậc trí lo trì giới,
-Mau lẹ làm thanh tịnh,
-Con đường đến Niết-Bàn.”
+> “Do ái sinh sầu ưu,
+Do ái sinh sợ hãi,
+Ai thoát khỏi tham ái,
+Không sầu, đâu sợ hãi?”
 >
-> *この義を知りて、賢者は戒により制御し、涅槃に至る道を速やかに浄むべし。*
+> *愛好より憂患生じ、愛好より畏怖生ず。
+愛好を離脱せる人には憂患なし。
+何処にか畏怖あらん。*
 
-<p align="right"><b>— Pham Dao, Ke 289</b></p>
+<p align="right"><b>— Pham Hy Ai, Ke 212</b></p>
 
 </td></tr>
 </table>
