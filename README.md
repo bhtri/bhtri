@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年11月29日**
+### **2026年11月30日**
 
 <div align="center">
 <table>
@@ -37,25 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 頑張ったものは、みな戦士だ
+> 若いときに苦い水を飲まなかったやつは、ひだちが悪いよ。
 
-<p align="right"><b>— アイゼン(葬送のフリーレン)</b></p>
+<p align="right"><b>— 山本有三</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Do ái sinh sầu ưu,
-Do ái sinh sợ hãi,
-Ai thoát khỏi tham ái,
-Không sầu, đâu sợ hãi?”
+> “Tháng tháng bỏ ngàn vàng,
+Tế tự cả trăm năm,
+Chẳng bằng trong giây lát,
+Cúng dường bậc tự tu.
+Cúng dường vậy tốt hơn,
+Hơn trăm năm tế tự.”
 >
-> *愛好より憂患生じ、愛好より畏怖生ず。
-愛好を離脱せる人には憂患なし。
-何処にか畏怖あらん。*
+> *月に月に千金を投じて供犠すること百年、しかも一人のよく修養せる人に供養すること瞬時なれば、この供養はかの百年の祭祀に勝る。*
 
-<p align="right"><b>— Pham Hy Ai, Ke 212</b></p>
+<p align="right"><b>— Pham Ngan, Ke 106</b></p>
 
 </td></tr>
 </table>
