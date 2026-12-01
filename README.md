@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年11月30日**
+### **2026年12月01日**
 
 <div align="center">
 <table>
@@ -37,25 +37,26 @@
 
 **🌸 名言 (Meigen)**
 
-> 若いときに苦い水を飲まなかったやつは、ひだちが悪いよ。
+> 昨日まで　人のことかと思いしが　おれが死ぬのか　それはたまらん
 
-<p align="right"><b>— 山本有三</b></p>
+<p align="right"><b>— 蜀山人</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Tháng tháng bỏ ngàn vàng,
-Tế tự cả trăm năm,
-Chẳng bằng trong giây lát,
-Cúng dường bậc tự tu.
-Cúng dường vậy tốt hơn,
-Hơn trăm năm tế tự.”
+> “Tỷ kheo, tát thuyền này,
+Thuyền không, nhẹ đi mau.
+Trừ tham, diệt sân hận,
+Tất chứng đạt Niết-Bàn.”
 >
-> *月に月に千金を投じて供犠すること百年、しかも一人のよく修養せる人に供養すること瞬時なれば、この供養はかの百年の祭祀に勝る。*
+> *比丘よ、この舟〔の水〕（身中の邪念）を汲み出せ、〔水〕汲み出されなば、〔舟は〕汝の為に疾く進まん。
+貪欲と
+瞋恚
+とを断たば汝は涅槃に至らん。*
 
-<p align="right"><b>— Pham Ngan, Ke 106</b></p>
+<p align="right"><b>— Pham Ty Kheo, Ke 369</b></p>
 
 </td></tr>
 </table>
