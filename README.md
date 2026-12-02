@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月01日**
+### **2026年12月02日**
 
 <div align="center">
 <table>
@@ -37,26 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 昨日まで　人のことかと思いしが　おれが死ぬのか　それはたまらん
+> 悦楽は、他人の苦痛を代償としたときに最も甘美である。
 
-<p align="right"><b>— 蜀山人</b></p>
+<p align="right"><b>— オヴィディウス</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Tỷ kheo, tát thuyền này,
-Thuyền không, nhẹ đi mau.
-Trừ tham, diệt sân hận,
-Tất chứng đạt Niết-Bàn.”
+> “Lúc trẻ không phạm hạnh,
+Không tìm kiếm bạc tiền;
+Như cây cung bị gẫy,
+Thở than những ngày qua.”
 >
-> *比丘よ、この舟〔の水〕（身中の邪念）を汲み出せ、〔水〕汲み出されなば、〔舟は〕汝の為に疾く進まん。
-貪欲と
-瞋恚
-とを断たば汝は涅槃に至らん。*
+> *壮時
+梵行
+を修せず、財宝を獲得せざりし者は、折れたる弓の如く、過去を偲び歎きて横たわる。*
 
-<p align="right"><b>— Pham Ty Kheo, Ke 369</b></p>
+<p align="right"><b>— Pham Gia, Ke 156</b></p>
 
 </td></tr>
 </table>
