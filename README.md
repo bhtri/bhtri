@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月02日**
+### **2026年12月03日**
 
 <div align="center">
 <table>
@@ -37,25 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 悦楽は、他人の苦痛を代償としたときに最も甘美である。
+> 趣味を持たなければ、天才も高等な馬鹿にすぎない。
 
-<p align="right"><b>— オヴィディウス</b></p>
+<p align="right"><b>— フランスの諺</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Lúc trẻ không phạm hạnh,
-Không tìm kiếm bạc tiền;
-Như cây cung bị gẫy,
-Thở than những ngày qua.”
+> “Bậc trâu chúa, thù thắng
+Bậc anh hùng, đại sĩ,
+Bậc chiến thắng, không nhiễm,
+Bậc tẩy sạch, giác ngộ,
+Ta gọi Bà-la-môn.”
 >
-> *壮時
-梵行
-を修せず、財宝を獲得せざりし者は、折れたる弓の如く、過去を偲び歎きて横たわる。*
+> *雄牛〔の如く強く〕、最も勝れ、勇者にして大仙、勝利に富み、無欲にして〔心垢を〕洗滌し、覚りたる人、我はこれを婆羅門と呼ぶ。*
 
-<p align="right"><b>— Pham Gia, Ke 156</b></p>
+<p align="right"><b>— Pham Ba La Mon, Ke 422</b></p>
 
 </td></tr>
 </table>
