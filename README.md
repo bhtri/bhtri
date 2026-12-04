@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月03日**
+### **2026年12月04日**
 
 <div align="center">
 <table>
@@ -37,24 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 趣味を持たなければ、天才も高等な馬鹿にすぎない。
+> 人類の歴史は、虐げられたものの勝利を忍耐強く待っている。
 
-<p align="right"><b>— フランスの諺</b></p>
+<p align="right"><b>— タゴール</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Bậc trâu chúa, thù thắng
-Bậc anh hùng, đại sĩ,
-Bậc chiến thắng, không nhiễm,
-Bậc tẩy sạch, giác ngộ,
-Ta gọi Bà-la-môn.”
+> Biết rõ sai biệt ấy,
+Người trí không phóng dật,
+Hoan hỷ, không phóng dật,
+An vui hạnh bậc Thánh.
 >
-> *雄牛〔の如く強く〕、最も勝れ、勇者にして大仙、勝利に富み、無欲にして〔心垢を〕洗滌し、覚りたる人、我はこれを婆羅門と呼ぶ。*
+> *よくこの理を悟り、不放逸に通達せる人は不放逸を歓び、聖者の境を楽しむ。*
 
-<p align="right"><b>— Pham Ba La Mon, Ke 422</b></p>
+<p align="right"><b>— Pham Khong Phong Dat, Ke 22</b></p>
 
 </td></tr>
 </table>
