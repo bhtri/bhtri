@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月04日**
+### **2026年12月05日**
 
 <div align="center">
 <table>
@@ -37,23 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 人類の歴史は、虐げられたものの勝利を忍耐強く待っている。
+> 全ての人間が平等である一つの場所がある――死ぬときである。その場合、彼らはすべてゼロである。
 
-<p align="right"><b>— タゴール</b></p>
+<p align="right"><b>— ウィリアム・サムナー</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> Biết rõ sai biệt ấy,
-Người trí không phóng dật,
-Hoan hỷ, không phóng dật,
-An vui hạnh bậc Thánh.
+> “Người bỏ rơi tham sân,
+Không mạn không ganh tị,
+Như hột cải đầu kim,
+Ta gọi Bà-la-môn.”
 >
-> *よくこの理を悟り、不放逸に通達せる人は不放逸を歓び、聖者の境を楽しむ。*
+> *その貪欲と
+瞋恚
+と慢心と虚偽との脱落せること、あたかも錐の尖端より芥子粒の〔落つる〕如くなる人、我はこれを婆羅門と呼ぶ。*
 
-<p align="right"><b>— Pham Khong Phong Dat, Ke 22</b></p>
+<p align="right"><b>— Pham Ba La Mon, Ke 407</b></p>
 
 </td></tr>
 </table>
