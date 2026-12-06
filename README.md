@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月05日**
+### **2026年12月06日**
 
 <div align="center">
 <table>
@@ -37,25 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 全ての人間が平等である一つの場所がある――死ぬときである。その場合、彼らはすべてゼロである。
+> 真の友情は、前と後ろ、どちらから見ても同じもの。前から見ればバラ、後ろから見ればトゲなどというものではない。
 
-<p align="right"><b>— ウィリアム・サムナー</b></p>
+<p align="right"><b>— リュッカート</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người bỏ rơi tham sân,
-Không mạn không ganh tị,
-Như hột cải đầu kim,
-Ta gọi Bà-la-môn.”
+> Vui thích không phóng dật,
+Tỷ kheo sợ phóng dật,
+Không thể bị thối đọa,
+Nhất định gần Niết Bàn.
 >
-> *その貪欲と
-瞋恚
-と慢心と虚偽との脱落せること、あたかも錐の尖端より芥子粒の〔落つる〕如くなる人、我はこれを婆羅門と呼ぶ。*
+> *不放逸を楽しみ、また放逸に畏怖を感ずる比丘は、既に涅槃に近づき、決して退転することなし。*
 
-<p align="right"><b>— Pham Ba La Mon, Ke 407</b></p>
+<p align="right"><b>— Pham Khong Phong Dat, Ke 32</b></p>
 
 </td></tr>
 </table>
