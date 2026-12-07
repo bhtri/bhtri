@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月06日**
+### **2026年12月07日**
 
 <div align="center">
 <table>
@@ -37,23 +37,27 @@
 
 **🌸 名言 (Meigen)**
 
-> 真の友情は、前と後ろ、どちらから見ても同じもの。前から見ればバラ、後ろから見ればトゲなどというものではない。
+> 苦痛には限度があるが、恐怖には限度がない。
 
-<p align="right"><b>— リュッカート</b></p>
+<p align="right"><b>— プルニウス</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> Vui thích không phóng dật,
-Tỷ kheo sợ phóng dật,
-Không thể bị thối đọa,
-Nhất định gần Niết Bàn.
+> “Ai tới đích, không sợ,
+Ly ái, không nhiễm ô
+Nhổ mũi tên sanh tử,
+Thân này thân cuối cùng.”
 >
-> *不放逸を楽しみ、また放逸に畏怖を感ずる比丘は、既に涅槃に近づき、決して退転することなし。*
+> *円成
+の境に達して畏怖なく、愛欲を離れて罪穢なく、
+有
+の矢を断てり。
+これ〔その〕最後身なり（すなわち更に輪廻せず）。*
 
-<p align="right"><b>— Pham Khong Phong Dat, Ke 32</b></p>
+<p align="right"><b>— Pham Tham Ai, Ke 351</b></p>
 
 </td></tr>
 </table>
