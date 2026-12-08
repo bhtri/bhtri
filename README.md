@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月07日**
+### **2026年12月08日**
 
 <div align="center">
 <table>
@@ -37,27 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 苦痛には限度があるが、恐怖には限度がない。
+> 男というものはどんなに違いがあってもせいぜい天と地の差だ。だが女というものは、一番良い女と一番悪い女の差は天国と地獄ほどの違いがある。
 
-<p align="right"><b>— プルニウス</b></p>
+<p align="right"><b>— テニソン</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Ai tới đích, không sợ,
-Ly ái, không nhiễm ô
-Nhổ mũi tên sanh tử,
-Thân này thân cuối cùng.”
+> “Tỷ kheo tuy tuổi nhỏ
+Siêng tu giáo pháp Phật,
+Soi sáng thế gian này,
+Như trăng thoát khỏi mây.”
 >
-> *円成
-の境に達して畏怖なく、愛欲を離れて罪穢なく、
-有
-の矢を断てり。
-これ〔その〕最後身なり（すなわち更に輪廻せず）。*
+> *たとい年少なりといえども、仏陀の教えに精勤する比丘は、雲を離れし月の如くこの世を照らす。*
 
-<p align="right"><b>— Pham Tham Ai, Ke 351</b></p>
+<p align="right"><b>— Pham Ty Kheo, Ke 382</b></p>
 
 </td></tr>
 </table>
