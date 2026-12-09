@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月08日**
+### **2026年12月09日**
 
 <div align="center">
 <table>
@@ -37,23 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 男というものはどんなに違いがあってもせいぜい天と地の差だ。だが女というものは、一番良い女と一番悪い女の差は天国と地獄ほどの違いがある。
+> 勝利に終わる戦争と言えども、常に一つの悪であると私は考える。政治は民衆をそれから守る努力をしなければならぬ。
 
-<p align="right"><b>— テニソン</b></p>
+<p align="right"><b>— オットー・フォン・ビスマルク</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Tỷ kheo tuy tuổi nhỏ
-Siêng tu giáo pháp Phật,
-Soi sáng thế gian này,
-Như trăng thoát khỏi mây.”
+> Nếu người nói nhiều kinh,
+Không hành trì, phóng dật;
+Như kẻ chăn bò người,
+Không phần Sa môn hạnh.
 >
-> *たとい年少なりといえども、仏陀の教えに精勤する比丘は、雲を離れし月の如くこの世を照らす。*
+> *たとい経典を誦すること多くとも、放逸にしてこれを実行せざる人は、他人の牛を数うる牧者に等しく、〔真の〕沙門の列に入らず。*
 
-<p align="right"><b>— Pham Ty Kheo, Ke 382</b></p>
+<p align="right"><b>— Pham Song Yeu, Ke 19</b></p>
 
 </td></tr>
 </table>
