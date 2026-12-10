@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月09日**
+### **2026年12月10日**
 
 <div align="center">
 <table>
@@ -37,23 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 勝利に終わる戦争と言えども、常に一つの悪であると私は考える。政治は民衆をそれから守る努力をしなければならぬ。
+> 僕の体を起こしてくれ。僕は、死ぬんだから。僕は雑作もなく死ぬよ。驚いたりしないでくれ！ありがたい！死がやってきたよ。
 
-<p align="right"><b>— オットー・フォン・ビスマルク</b></p>
+<p align="right"><b>— ジョン・キーツ（英・詩人）</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> Nếu người nói nhiều kinh,
-Không hành trì, phóng dật;
-Như kẻ chăn bò người,
-Không phần Sa môn hạnh.
+> “Người nhặt các loại hoa,
+Ý đắm say, tham nhiễm,
+Bị thần chết mang đi,
+Như lụt trôi làng ngủ.”
 >
-> *たとい経典を誦すること多くとも、放逸にしてこれを実行せざる人は、他人の牛を数うる牧者に等しく、〔真の〕沙門の列に入らず。*
+> *花（快楽）をのみ摘みて心貪着せる人を、死は捉え去る、あたかも眠れる村落を瀑流の〔
+漂蕩
+し去る〕如く。*
 
-<p align="right"><b>— Pham Song Yeu, Ke 19</b></p>
+<p align="right"><b>— Pham Hoa, Ke 47</b></p>
 
 </td></tr>
 </table>
