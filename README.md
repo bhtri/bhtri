@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月10日**
+### **2026年12月11日**
 
 <div align="center">
 <table>
@@ -37,25 +37,26 @@
 
 **🌸 名言 (Meigen)**
 
-> 僕の体を起こしてくれ。僕は、死ぬんだから。僕は雑作もなく死ぬよ。驚いたりしないでくれ！ありがたい！死がやってきたよ。
+> 終わりのある愛は悲劇じゃないわ。終わりのない愛こそ悲劇なのよ。
 
-<p align="right"><b>— ジョン・キーツ（英・詩人）</b></p>
+<p align="right"><b>— シャーリ・ハザード</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người nhặt các loại hoa,
-Ý đắm say, tham nhiễm,
-Bị thần chết mang đi,
-Như lụt trôi làng ngủ.”
+> “Hạnh sáng như vàng ròng,
+Ai dám chê vị ấy?
+Chư thiên phải khen thưởng,
+Phạm Thiên cũng tán dương “.
 >
-> *花（快楽）をのみ摘みて心貪着せる人を、死は捉え去る、あたかも眠れる村落を瀑流の〔
-漂蕩
-し去る〕如く。*
+> *あたかも
+閻浮檀金
+にて造りし貨幣の如く、誰か彼を謗り得んや。
+諸天も彼を称讃し、彼は梵天によりてもまた称讃せらる。*
 
-<p align="right"><b>— Pham Hoa, Ke 47</b></p>
+<p align="right"><b>— Pham Phan No, Ke 230</b></p>
 
 </td></tr>
 </table>
