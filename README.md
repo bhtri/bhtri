@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月11日**
+### **2026年12月12日**
 
 <div align="center">
 <table>
@@ -37,26 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 終わりのある愛は悲劇じゃないわ。終わりのない愛こそ悲劇なのよ。
+> 醜い女は我慢できるが、高慢な女は辛抱できない。
 
-<p align="right"><b>— シャーリ・ハザード</b></p>
+<p align="right"><b>— ナポレオン</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Hạnh sáng như vàng ròng,
-Ai dám chê vị ấy?
-Chư thiên phải khen thưởng,
-Phạm Thiên cũng tán dương “.
+> “Hỡi này Bà là môn,
+Hãy tinh tấn đoạn dòng,
+Từ bỏ các dục lạc,
+Biết được hành đoạn diệt,
+Người là bậc vô vi.”
 >
-> *あたかも
-閻浮檀金
-にて造りし貨幣の如く、誰か彼を謗り得んや。
-諸天も彼を称讃し、彼は梵天によりてもまた称讃せらる。*
+> *婆羅門よ、勇敢に〔欲の〕流れを断て、諸欲を去れ。
+万象の滅尽を知りて汝は無作（涅槃）を知る。*
 
-<p align="right"><b>— Pham Phan No, Ke 230</b></p>
+<p align="right"><b>— Pham Ba La Mon, Ke 383</b></p>
 
 </td></tr>
 </table>
