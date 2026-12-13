@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月12日**
+### **2026年12月13日**
 
 <div align="center">
 <table>
@@ -37,25 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 醜い女は我慢できるが、高慢な女は辛抱できない。
+> 恋というものは、オーバーのように、着たり脱いだりできるものじゃないんだ。
 
-<p align="right"><b>— ナポレオン</b></p>
+<p align="right"><b>— 映画「チャンピオン」より</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Hỡi này Bà là môn,
-Hãy tinh tấn đoạn dòng,
-Từ bỏ các dục lạc,
-Biết được hành đoạn diệt,
-Người là bậc vô vi.”
+> Khó nắm giữ, khinh động,
+Theo các dục quay cuồng.
+Lành thay, điều phục tâm;
+Tâm điều, an lạc đến.
 >
-> *婆羅門よ、勇敢に〔欲の〕流れを断て、諸欲を去れ。
-万象の滅尽を知りて汝は無作（涅槃）を知る。*
+> *捉え難く軽躁にして欲に随いて赴く心を、制御するはまことに善し。
+制御せられたる心は安楽をもたらす。*
 
-<p align="right"><b>— Pham Ba La Mon, Ke 383</b></p>
+<p align="right"><b>— Pham Tam, Ke 35</b></p>
 
 </td></tr>
 </table>
