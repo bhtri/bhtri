@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月13日**
+### **2026年12月14日**
 
 <div align="center">
 <table>
@@ -37,24 +37,26 @@
 
 **🌸 名言 (Meigen)**
 
-> 恋というものは、オーバーのように、着たり脱いだりできるものじゃないんだ。
+> 恋愛というものは常に一時の幻影で、必ず亡（ほろ）び、さめるものだ、ということを知っている大人の心は不幸だ。
 
-<p align="right"><b>— 映画「チャンピオン」より</b></p>
+<p align="right"><b>— 坂口安吾</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> Khó nắm giữ, khinh động,
-Theo các dục quay cuồng.
-Lành thay, điều phục tâm;
-Tâm điều, an lạc đến.
+> “Nếu người làm điều ác,
+Chớ tiếp tục làm thêm.
+Chớ ước muốn điều ác,
+Chứa ác, tất chịu khổ.”
 >
-> *捉え難く軽躁にして欲に随いて赴く心を、制御するはまことに善し。
-制御せられたる心は安楽をもたらす。*
+> *たとい人悪をなすも、重ねてこれをなすべからず、これを喜ぶべからず。
+悪の
+積集
+は苦なり。*
 
-<p align="right"><b>— Pham Tam, Ke 35</b></p>
+<p align="right"><b>— Pham Ac, Ke 117</b></p>
 
 </td></tr>
 </table>
