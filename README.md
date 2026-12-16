@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月15日**
+### **2026年12月16日**
 
 <div align="center">
 <table>
@@ -37,26 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 亀の肉がさまざまな肉の味わいを持っているのと同じく、結婚もまたいろいろと変わった味を持っている。そして、亀が歩みののろい動物であるのと同じく、結婚もまた足取りののろいものである。
+> 結局、安さで戦っている限り、キツい状況はずっと続いていきますからね。
 
-<p align="right"><b>— キュルケゴール</b></p>
+<p align="right"><b>— 西村博之（ひろゆき）</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Cỏ làm hại ruộng vườn,
-Sân làm hại người đời.
-Bố thí người ly sân,
-Do vậy được quả lớn.”
+> “Người nhặt các loại hoa,
+Ý đắm say, tham nhiễm,
+Bị thần chết mang đi,
+Như lụt trôi làng ngủ.”
 >
-> *田は雑草により損なわれ、この世の衆生は
-瞋恚
-により損なわる。
-されば瞋恚を離れし人への施与は大果報あり。*
+> *花（快楽）をのみ摘みて心貪着せる人を、死は捉え去る、あたかも眠れる村落を瀑流の〔
+漂蕩
+し去る〕如く。*
 
-<p align="right"><b>— Pham Tham Ai, Ke 357</b></p>
+<p align="right"><b>— Pham Hoa, Ke 47</b></p>
 
 </td></tr>
 </table>
