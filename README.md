@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月16日**
+### **2026年12月17日**
 
 <div align="center">
 <table>
@@ -37,25 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 結局、安さで戦っている限り、キツい状況はずっと続いていきますからね。
+> Whatever you do will be insignificant. but it is very important that you do it.自分が行動したことすべては取るに足らないことかもしれない。しかし、行動したというそのことが重要なのである。
 
-<p align="right"><b>— 西村博之（ひろゆき）</b></p>
+<p align="right"><b>— ガンディー　[ガンジー](インド独立指導者)</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người nhặt các loại hoa,
-Ý đắm say, tham nhiễm,
-Bị thần chết mang đi,
-Như lụt trôi làng ngủ.”
+> “Hãy vui không phóng dật,
+Khéo phòng hộ tâm ý.
+Kéo mình khỏi ác đạo,
+Như voi bị sa lầy.”
 >
-> *花（快楽）をのみ摘みて心貪着せる人を、死は捉え去る、あたかも眠れる村落を瀑流の〔
-漂蕩
-し去る〕如く。*
+> *汝ら不放逸を楽しめ、自己の心を護れ。
+自己を難処（煩悩）より救出せよ、あたかも泥中に陥れる象の如くに。*
 
-<p align="right"><b>— Pham Hoa, Ke 47</b></p>
+<p align="right"><b>— Pham Voi, Ke 327</b></p>
 
 </td></tr>
 </table>
