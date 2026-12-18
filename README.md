@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月17日**
+### **2026年12月18日**
 
 <div align="center">
 <table>
@@ -37,24 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> Whatever you do will be insignificant. but it is very important that you do it.自分が行動したことすべては取るに足らないことかもしれない。しかし、行動したというそのことが重要なのである。
+> 若者よ恋をしろ､身分やお金はないけれど､恋すりゃ希望が湧いてくる。
 
-<p align="right"><b>— ガンディー　[ガンジー](インド独立指導者)</b></p>
+<p align="right"><b>— 関口峭市</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Hãy vui không phóng dật,
-Khéo phòng hộ tâm ý.
-Kéo mình khỏi ác đạo,
-Như voi bị sa lầy.”
+> “Dầu nói ngàn ngàn lời,
+Nhưng không gì lợi ích,
+Tốt hơn một câu nghĩa,
+Nghe xong, được tịnh lạc.”
 >
-> *汝ら不放逸を楽しめ、自己の心を護れ。
-自己を難処（煩悩）より救出せよ、あたかも泥中に陥れる象の如くに。*
+> *たとい無益の語を集めて一千言を成すとも、聞きて寂静を得べき、有益の一語これに勝る。*
 
-<p align="right"><b>— Pham Voi, Ke 327</b></p>
+<p align="right"><b>— Pham Ngan, Ke 100</b></p>
 
 </td></tr>
 </table>
