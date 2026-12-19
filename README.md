@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月18日**
+### **2026年12月19日**
 
 <div align="center">
 <table>
@@ -37,23 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 若者よ恋をしろ､身分やお金はないけれど､恋すりゃ希望が湧いてくる。
+> 大文字ばかりで印刷された書物は読みにくい。日曜日ばかりの人生もそれと同じだ。
 
-<p align="right"><b>— 関口峭市</b></p>
+<p align="right"><b>— ジョン・パウル</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Dầu nói ngàn ngàn lời,
-Nhưng không gì lợi ích,
-Tốt hơn một câu nghĩa,
-Nghe xong, được tịnh lạc.”
+> “Lúc trẻ, không phạm hạnh,
+Không tìm kiếm bạc tiền.
+Như cò già bên ao,
+Ủ rũ, không tôm cá.”
 >
-> *たとい無益の語を集めて一千言を成すとも、聞きて寂静を得べき、有益の一語これに勝る。*
+> *壮時
+梵行
+を修せず、財宝を獲得せざりし者は、魚なき池の老鷺の如くに死滅す。*
 
-<p align="right"><b>— Pham Ngan, Ke 100</b></p>
+<p align="right"><b>— Pham Gia, Ke 155</b></p>
 
 </td></tr>
 </table>
