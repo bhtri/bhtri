@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月19日**
+### **2026年12月20日**
 
 <div align="center">
 <table>
@@ -37,25 +37,25 @@
 
 **🌸 名言 (Meigen)**
 
-> 大文字ばかりで印刷された書物は読みにくい。日曜日ばかりの人生もそれと同じだ。
+> 最も良い作家とは、文学者であることを恥ずかしく思っている人間だ。
 
-<p align="right"><b>— ジョン・パウル</b></p>
+<p align="right"><b>— ニーチェ</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Lúc trẻ, không phạm hạnh,
-Không tìm kiếm bạc tiền.
-Như cò già bên ao,
-Ủ rũ, không tôm cá.”
+> “Ðêm dài cho kẻ thức,
+Ðường dài cho kẻ mệt,
+Luân hồi dài, kẻ ngu,
+Không biết chơn diệu pháp.”
 >
-> *壮時
-梵行
-を修せず、財宝を獲得せざりし者は、魚なき池の老鷺の如くに死滅す。*
+> *不眠者には夜長く、疲れたる人には一
+由旬
+（距離の単位）も長く、正法を知らざる愚者には流転長し。*
 
-<p align="right"><b>— Pham Gia, Ke 155</b></p>
+<p align="right"><b>— Pham Ngu, Ke 60</b></p>
 
 </td></tr>
 </table>
