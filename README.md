@@ -37,30 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 立法者にしろ、革命家にしろ、平等と自由を同じに約束する者は、空想家でなければ詐欺師である。
+> 生まれるのはやさしいが、人となるのは難しい。
 
-<p align="right"><b>— ゲーテ</b></p>
+<p align="right"><b>— フィリピンの諺</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Voi luyện, đưa dự hội,
-Ngựa luyện, được vua cưỡi,
-Người luyện, bậc tối thượng
-Chịu đựng mọi phỉ báng.”
+> Tâm khó thấy, tế nhị,
+Theo các dục quay cuồng.
+Người trí phòng hộ tâm,
+Tâm hộ, an lạc đến.
 >
-> *〔人は〕
-調御
-せられたる〔象〕を戦場に導き、王は
-調御
-せられたる〔象〕に乗る。
-誹謗を堪え忍び
-調御
-せられたる人は、人中の最勝者なり。*
+> *極めて見難く極めて微妙にして欲に随いて赴く心を、賢慮ある者は護るべし。
+護られたる心は安楽をもたらす。*
 
-<p align="right"><b>— Pham Voi, Ke 321</b></p>
+<p align="right"><b>— Pham Tam, Ke 36</b></p>
 
 </td></tr>
 </table>
