@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月20日**
+### **2026年12月21日**
 
 <div align="center">
 <table>
@@ -37,25 +37,30 @@
 
 **🌸 名言 (Meigen)**
 
-> 最も良い作家とは、文学者であることを恥ずかしく思っている人間だ。
+> 立法者にしろ、革命家にしろ、平等と自由を同じに約束する者は、空想家でなければ詐欺師である。
 
-<p align="right"><b>— ニーチェ</b></p>
+<p align="right"><b>— ゲーテ</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Ðêm dài cho kẻ thức,
-Ðường dài cho kẻ mệt,
-Luân hồi dài, kẻ ngu,
-Không biết chơn diệu pháp.”
+> “Voi luyện, đưa dự hội,
+Ngựa luyện, được vua cưỡi,
+Người luyện, bậc tối thượng
+Chịu đựng mọi phỉ báng.”
 >
-> *不眠者には夜長く、疲れたる人には一
-由旬
-（距離の単位）も長く、正法を知らざる愚者には流転長し。*
+> *〔人は〕
+調御
+せられたる〔象〕を戦場に導き、王は
+調御
+せられたる〔象〕に乗る。
+誹謗を堪え忍び
+調御
+せられたる人は、人中の最勝者なり。*
 
-<p align="right"><b>— Pham Ngu, Ke 60</b></p>
+<p align="right"><b>— Pham Voi, Ke 321</b></p>
 
 </td></tr>
 </table>
