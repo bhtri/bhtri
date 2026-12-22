@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月21日**
+### **2026年12月22日**
 
 <div align="center">
 <table>
@@ -37,24 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 生まれるのはやさしいが、人となるのは難しい。
+> 幸福に恵まれるために知恵はいらない。しかし、この幸福を活かすためには知恵がいる。
 
-<p align="right"><b>— フィリピンの諺</b></p>
+<p align="right"><b>—  出典:ユダヤの諺 [ことわざ]</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> Tâm khó thấy, tế nhị,
-Theo các dục quay cuồng.
-Người trí phòng hộ tâm,
-Tâm hộ, an lạc đến.
+> “Người tâm ý an tịnh,
+Lời an, nghiệp cũng an,
+Chánh trí, chơn giải thoát,
+Tịnh lạc là vị ấy.”
 >
-> *極めて見難く極めて微妙にして欲に随いて赴く心を、賢慮ある者は護るべし。
-護られたる心は安楽をもたらす。*
+> *正智によりて解脱し、安穏を得たる聖者の意は寂静なり。
+語もまた業も寂静なり。*
 
-<p align="right"><b>— Pham Tam, Ke 36</b></p>
+<p align="right"><b>— Pham A-La-Han, Ke 96</b></p>
 
 </td></tr>
 </table>
