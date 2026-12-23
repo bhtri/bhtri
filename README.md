@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月22日**
+### **2026年12月23日**
 
 <div align="center">
 <table>
@@ -37,24 +37,27 @@
 
 **🌸 名言 (Meigen)**
 
-> 幸福に恵まれるために知恵はいらない。しかし、この幸福を活かすためには知恵がいる。
+> 道徳なき経済は犯罪であり、経済なき道徳は寝言である
 
-<p align="right"><b>—  出典:ユダヤの諺 [ことわざ]</b></p>
+<p align="right"><b>— 二宮尊徳(二宮金次郎)</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người tâm ý an tịnh,
-Lời an, nghiệp cũng an,
-Chánh trí, chơn giải thoát,
-Tịnh lạc là vị ấy.”
+> “Ta không gọi Phạm Chí,
+Vì chỗ sanh, mẹ sanh.
+Chỉ được gọi tên suông
+Nếu tâm còn phiền não.
+Không phiền não, chấp trước
+Ta gọi Bà-la-môn.”
 >
-> *正智によりて解脱し、安穏を得たる聖者の意は寂静なり。
-語もまた業も寂静なり。*
+> *我はまた、胎により母系によりて婆羅門と呼ばず。
+彼は〔不遜にも世尊を〕「ボー」（「友よ」の義）と呼び、彼は実に富裕なれども執着あり。
+無一物にして執着なき人、我はこれを婆羅門と呼ぶ。*
 
-<p align="right"><b>— Pham A-La-Han, Ke 96</b></p>
+<p align="right"><b>— Pham Ba La Mon, Ke 396</b></p>
 
 </td></tr>
 </table>
