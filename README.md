@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月23日**
+### **2026年12月24日**
 
 <div align="center">
 <table>
@@ -37,27 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 道徳なき経済は犯罪であり、経済なき道徳は寝言である
+> 人は信念とともに若く、疑惑とともに老いる。人は自信とともに若く、恐怖とともに老いる。希望ある限り若く、失望とともに老い朽ちる。
 
-<p align="right"><b>— 二宮尊徳(二宮金次郎)</b></p>
+<p align="right"><b>— サミュエル・ウルマン</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Ta không gọi Phạm Chí,
-Vì chỗ sanh, mẹ sanh.
-Chỉ được gọi tên suông
-Nếu tâm còn phiền não.
-Không phiền não, chấp trước
-Ta gọi Bà-la-môn.”
+> “Người ngu làm điều ác,
+Không ý thức việc làm.
+Do tự nghiệp, người ngu
+Bị nung nấu, như lửa.”
 >
-> *我はまた、胎により母系によりて婆羅門と呼ばず。
-彼は〔不遜にも世尊を〕「ボー」（「友よ」の義）と呼び、彼は実に富裕なれども執着あり。
-無一物にして執着なき人、我はこれを婆羅門と呼ぶ。*
+> *愚者は悪業をなして悟らず、暗鈍にして自己の業により苦しむこと、あたかも火に焼かるるが如し。*
 
-<p align="right"><b>— Pham Ba La Mon, Ke 396</b></p>
+<p align="right"><b>— Pham Hinh Phat, Ke 136</b></p>
 
 </td></tr>
 </table>
