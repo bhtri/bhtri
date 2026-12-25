@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月24日**
+### **2026年12月25日**
 
 <div align="center">
 <table>
@@ -37,23 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 人は信念とともに若く、疑惑とともに老いる。人は自信とともに若く、恐怖とともに老いる。希望ある限り若く、失望とともに老い朽ちる。
+> 希望とは世界の状態ではなく心の状態である。希望、この深く力強い感覚は、物事がうまくいっているときの喜びや成功が明らかな企業に投資する意欲などとはまったく異なるものだ。むしろ、価値があるという理由で働くことのできる能力である。
 
-<p align="right"><b>— サミュエル・ウルマン</b></p>
+<p align="right"><b>— ヴァーツラフ・ハヴェル(チェコ大統領) 出典:プラハ獄中記 </b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người ngu làm điều ác,
-Không ý thức việc làm.
-Do tự nghiệp, người ngu
-Bị nung nấu, như lửa.”
+> “Ðệ tử bậc chánh giác,
+Không tìm cầu dục lạc,
+Dầu là dục chư thiên,
+Chỉ ưa thích ái diệt.”
 >
-> *愚者は悪業をなして悟らず、暗鈍にして自己の業により苦しむこと、あたかも火に焼かるるが如し。*
+> *天上の欲楽に於ても喜悦せず。
+正等覚者の弟子は愛欲を滅尽するを喜ぶ。*
 
-<p align="right"><b>— Pham Hinh Phat, Ke 136</b></p>
+<p align="right"><b>— Pham Phat Da, Ke 187</b></p>
 
 </td></tr>
 </table>
