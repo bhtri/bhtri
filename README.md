@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月25日**
+### **2026年12月26日**
 
 <div align="center">
 <table>
@@ -37,24 +37,27 @@
 
 **🌸 名言 (Meigen)**
 
-> 希望とは世界の状態ではなく心の状態である。希望、この深く力強い感覚は、物事がうまくいっているときの喜びや成功が明らかな企業に投資する意欲などとはまったく異なるものだ。むしろ、価値があるという理由で働くことのできる能力である。
+> 親の節度は子供にとっての最大の教訓である。
 
-<p align="right"><b>— ヴァーツラフ・ハヴェル(チェコ大統領) 出典:プラハ獄中記 </b></p>
+<p align="right"><b>— ストバイオス『精華集』</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Ðệ tử bậc chánh giác,
-Không tìm cầu dục lạc,
-Dầu là dục chư thiên,
-Chỉ ưa thích ái diệt.”
+> “Người trị thủy dẫn nước,
+Kẻ làm tên nắn tên,
+Người thợ mộc uốn ván,
+Bậc tự điều, điều thân.”
 >
-> *天上の欲楽に於ても喜悦せず。
-正等覚者の弟子は愛欲を滅尽するを喜ぶ。*
+> *治水者は水を導き、箭匠は
+箭
+を矯め、木匠は木を矯め、有徳者は自己を
+調御
+す。*
 
-<p align="right"><b>— Pham Phat Da, Ke 187</b></p>
+<p align="right"><b>— Pham Hinh Phat, Ke 145</b></p>
 
 </td></tr>
 </table>
