@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月26日**
+### **2026年12月27日**
 
 <div align="center">
 <table>
@@ -37,27 +37,24 @@
 
 **🌸 名言 (Meigen)**
 
-> 親の節度は子供にとっての最大の教訓である。
+> 「最近は親しい友人にもだまされる」「それが友人というものだ」
 
-<p align="right"><b>— ストバイオス『精華集』</b></p>
+<p align="right"><b>— 『ダンス・ウィル・ウルブス』</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người trị thủy dẫn nước,
-Kẻ làm tên nắn tên,
-Người thợ mộc uốn ván,
-Bậc tự điều, điều thân.”
+> “Dễ thay, sống không hổ
+Sống lỗ mãng như quạ,
+Sống công kích huênh hoang,
+Sống liều lĩnh, nhiễm ô.”
 >
-> *治水者は水を導き、箭匠は
-箭
-を矯め、木匠は木を矯め、有徳者は自己を
-調御
-す。*
+> *慚愧心
+なく、厚顔・暴戻・大胆・傲慢にして、罪に汚れたる人の生活は安易なり。*
 
-<p align="right"><b>— Pham Hinh Phat, Ke 145</b></p>
+<p align="right"><b>— Pham Cau Ue, Ke 244</b></p>
 
 </td></tr>
 </table>
