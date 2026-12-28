@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月27日**
+### **2026年12月28日**
 
 <div align="center">
 <table>
@@ -37,24 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 「最近は親しい友人にもだまされる」「それが友人というものだ」
+> 中くらいでいい、そこにちょっぴりいいものがありさえすればいい、そういう生き方はできませんか。
 
-<p align="right"><b>— 『ダンス・ウィル・ウルブス』</b></p>
+<p align="right"><b>— 古山高麗雄(作家)</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Dễ thay, sống không hổ
-Sống lỗ mãng như quạ,
-Sống công kích huênh hoang,
-Sống liều lĩnh, nhiễm ô.”
+> “Ở đời, vật dài, ngắn,
+Nhỏ, lớn, đẹp hay xấu
+Phàm không cho không lấy,
+Ta gọi Bà-la-môn.”
 >
-> *慚愧心
-なく、厚顔・暴戻・大胆・傲慢にして、罪に汚れたる人の生活は安易なり。*
+> *この世に於て、長きも短きも、小なるも大なるも、浄きも浄からざるも、与えられざるものを取らざる人、我はこれを婆羅門と呼ぶ。*
 
-<p align="right"><b>— Pham Cau Ue, Ke 244</b></p>
+<p align="right"><b>— Pham Ba La Mon, Ke 409</b></p>
 
 </td></tr>
 </table>
