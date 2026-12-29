@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月28日**
+### **2026年12月29日**
 
 <div align="center">
 <table>
@@ -37,23 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 中くらいでいい、そこにちょっぴりいいものがありさえすればいい、そういう生き方はできませんか。
+> 過去も未来も現在も、いつか全てが懐かしい。
 
-<p align="right"><b>— 古山高麗雄(作家)</b></p>
+<p align="right"><b>— 嬉野雅道(水曜どうでしょうカメラマン)</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Ở đời, vật dài, ngắn,
-Nhỏ, lớn, đẹp hay xấu
-Phàm không cho không lấy,
-Ta gọi Bà-la-môn.”
+> “Tỷ kheo tuy tuổi nhỏ
+Siêng tu giáo pháp Phật,
+Soi sáng thế gian này,
+Như trăng thoát khỏi mây.”
 >
-> *この世に於て、長きも短きも、小なるも大なるも、浄きも浄からざるも、与えられざるものを取らざる人、我はこれを婆羅門と呼ぶ。*
+> *たとい年少なりといえども、仏陀の教えに精勤する比丘は、雲を離れし月の如くこの世を照らす。*
 
-<p align="right"><b>— Pham Ba La Mon, Ke 409</b></p>
+<p align="right"><b>— Pham Ty Kheo, Ke 382</b></p>
 
 </td></tr>
 </table>
