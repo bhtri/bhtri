@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月29日**
+### **2026年12月30日**
 
 <div align="center">
 <table>
@@ -37,23 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> 過去も未来も現在も、いつか全てが懐かしい。
+> せっかく自由と独立を手に入れても、そんなに年をとってからではどうすればいいの？
 
-<p align="right"><b>— 嬉野雅道(水曜どうでしょうカメラマン)</b></p>
+<p align="right"><b>— バーバラ・ビム</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Tỷ kheo tuy tuổi nhỏ
-Siêng tu giáo pháp Phật,
-Soi sáng thế gian này,
-Như trăng thoát khỏi mây.”
+> “Tỷ kheo chế ngự miệng,
+Vừa lời, không cống cao,
+Khi trình bày pháp nghĩa,
+Lời lẽ dịu ngọt ngào.”
 >
-> *たとい年少なりといえども、仏陀の教えに精勤する比丘は、雲を離れし月の如くこの世を照らす。*
+> *口を慎み、語る所賢明に、寂静にして正理と正法とを明らかにする比丘は、その説く所甘美なり。*
 
-<p align="right"><b>— Pham Ty Kheo, Ke 382</b></p>
+<p align="right"><b>— Pham Ty Kheo, Ke 363</b></p>
 
 </td></tr>
 </table>
