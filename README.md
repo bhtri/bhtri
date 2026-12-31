@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月30日**
+### **2026年12月31日**
 
 <div align="center">
 <table>
@@ -37,23 +37,23 @@
 
 **🌸 名言 (Meigen)**
 
-> せっかく自由と独立を手に入れても、そんなに年をとってからではどうすればいいの？
+> アイデアは善良で勇敢な人の頭と腕で活用されなければならない。さもないと、それは夢にすぎない。
 
-<p align="right"><b>— バーバラ・ビム</b></p>
+<p align="right"><b>— エマーソン</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Tỷ kheo chế ngự miệng,
-Vừa lời, không cống cao,
-Khi trình bày pháp nghĩa,
-Lời lẽ dịu ngọt ngào.”
+> “Như hồ nước sâu thẳm,
+Trong sáng, không khuấy đục,
+Cũng vậy, nghe chánh pháp,
+Người trí hưởng tịnh lạc.”
 >
-> *口を慎み、語る所賢明に、寂静にして正理と正法とを明らかにする比丘は、その説く所甘美なり。*
+> *深き池の静かにして澄める如く、賢者は法を聞きて心清澄なり。*
 
-<p align="right"><b>— Pham Ty Kheo, Ke 363</b></p>
+<p align="right"><b>— Pham Hien Tri, Ke 82</b></p>
 
 </td></tr>
 </table>
