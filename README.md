@@ -29,7 +29,7 @@
 
 ---
 
-### **2026年12月31日**
+### **2027年01月01日**
 
 <div align="center">
 <table>
@@ -37,23 +37,26 @@
 
 **🌸 名言 (Meigen)**
 
-> アイデアは善良で勇敢な人の頭と腕で活用されなければならない。さもないと、それは夢にすぎない。
+> 黙って泣く子供のすすり泣きは、怒り狂った強い男のそれよりももっと深い呪いである。
 
-<p align="right"><b>— エマーソン</b></p>
+<p align="right"><b>— エリザベス・ブラウンニング</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Như hồ nước sâu thẳm,
-Trong sáng, không khuấy đục,
-Cũng vậy, nghe chánh pháp,
-Người trí hưởng tịnh lạc.”
+> “Người ưa ngủ, ăn lớn
+Nằm lăn lóc qua lại,
+Chẳng khác heo no bụng,
+Kẻ ngu nhập thai mãi.”
 >
-> *深き池の静かにして澄める如く、賢者は法を聞きて心清澄なり。*
+> *懶惰
+にして大食し、惰眠を貪りて
+輾転
+として臥し、穀類に飽満せる大豚の如くならば、〔かかる〕愚者は再々胞胎に入る（すなわち輪廻す）。*
 
-<p align="right"><b>— Pham Hien Tri, Ke 82</b></p>
+<p align="right"><b>— Pham Voi, Ke 325</b></p>
 
 </td></tr>
 </table>
