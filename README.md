@@ -29,7 +29,7 @@
 
 ---
 
-### **2027年01月01日**
+### **2027年01月02日**
 
 <div align="center">
 <table>
@@ -37,26 +37,26 @@
 
 **🌸 名言 (Meigen)**
 
-> 黙って泣く子供のすすり泣きは、怒り狂った強い男のそれよりももっと深い呪いである。
+> そのほくろの中にいぼを見出すまでの間、僕は君を愛するだろう。
 
-<p align="right"><b>— エリザベス・ブラウンニング</b></p>
+<p align="right"><b>— ジュール・ルナール</b></p>
 
 </td></tr>
 <tr><td>
 
 **📿 Kinh Phap Cu (Dhammapada)**
 
-> “Người ưa ngủ, ăn lớn
-Nằm lăn lóc qua lại,
-Chẳng khác heo no bụng,
-Kẻ ngu nhập thai mãi.”
+> “Thật khó tìm ở đời,
+Người biết thẹn, tự chế,
+Biết tránh né chỉ trích
+Như ngựa hiền tránh roi.”
 >
-> *懶惰
-にして大食し、惰眠を貪りて
-輾転
-として臥し、穀類に飽満せる大豚の如くならば、〔かかる〕愚者は再々胞胎に入る（すなわち輪廻す）。*
+> *この世に於て
+慚愧
+を以て自己を制する者ありや。
+良馬の鞭を〔蒙らざる〕如く、彼は誹謗を蒙らず。*
 
-<p align="right"><b>— Pham Voi, Ke 325</b></p>
+<p align="right"><b>— Pham Hinh Phat, Ke 143</b></p>
 
 </td></tr>
 </table>
